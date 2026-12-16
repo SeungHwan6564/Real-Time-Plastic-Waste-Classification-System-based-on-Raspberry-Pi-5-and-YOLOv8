@@ -1,0 +1,4 @@
+ultralytics==8.4.46
+pyserial>=3.5,<4
+numpy
+opencv-python
